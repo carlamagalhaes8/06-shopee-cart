@@ -15,7 +15,8 @@ const item3 = await createItem("Faixa azul", 39.99, 3);
 await cartService.addItem(myCart, item1);
 await cartService.addItem(myCart, item2);
 
-await cartService.removeItem(myCart, 2);
+// await cartService.removeItem(myCart, 2);
+await cartService.removeItem(myCart, item2);
 
 await cartService.displayCart(myCart);
 
